@@ -1,0 +1,71 @@
+name: khambenh
+description: "Hệ thống đặt lịch khám bệnh trực tuyến"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  image_picker: ^1.0.4
+  flutter:
+    sdk: flutter
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.7.0
+  
+  # Format date, currency
+  intl: ^0.19.0
+  
+  # Firebase
+  firebase_core: ^3.12.0
+  firebase_auth: ^5.5.0
+  cloud_firestore: ^5.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Doctor images
+    - assets/images/doctor1.png
+    - assets/images/doctor2.png
+    - assets/images/doctor3.png
+    - assets/images/doctor4.png
+    - assets/images/doctor5.png
+    - assets/images/doctor6.png
+    - assets/images/doctor7.png
+    - assets/images/doctor8.png
+    - assets/images/doctor9.png
+    - assets/images/doctor10.png
+    - assets/images/doctor11.png
+    - assets/images/doctor12.png
+    - assets/images/doctor13.png
+    - assets/images/doctor14.png
+    - assets/images/doctor15.png
+    - assets/images/doctor16.png
+    - assets/images/doctor20.png
+    # Specialty images
+    - assets/images/timmach.png
+    - assets/images/taimuihong.png
+    - assets/images/nhi.png
+    - assets/images/ungbuou.png
+    - assets/images/noi.png
+    - assets/images/yhoc.png
+    - assets/images/xetnghiem.png
+    - assets/images/hinhanh.png
+    # Logo
+    - assets/images/logo.png
+
+  # Fonts (nếu cần)
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: assets/fonts/Roboto-Regular.ttf
+  #       - asset: assets/fonts/Roboto-Bold.ttf
+  #         weight: 700
